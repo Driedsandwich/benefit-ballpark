@@ -30,7 +30,7 @@ export class AssistantMount {
       if (first) first.textContent = AssistantMount.GREETING;
       page.attachAssistant(engine);
       status.textContent = engine.byokKey && engine.byokKey !== "demo"
-        ? "The assistant is ready." : "Add your own API key in AI model settings to use the assistant.";
+        ? "The assistant is ready." : "Add your own API key in AI model settings to use the assistant. Use a model that can call tools: gpt-5.5 worked here. OpenAI refuses gpt-6-luna and gpt-5.6-luna at their default settings.";
       return engine;
     } catch {
       status.textContent = "The assistant could not load. The form and downloads are still available.";
