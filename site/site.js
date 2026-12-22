@@ -41,10 +41,13 @@ export class AssistantMount {
 
 if (typeof window !== "undefined") {
   const button = document.getElementById("enable-assistant");
-  button.addEventListener("click", async () => {
+  // Connecting loads this site's own files only. Nothing goes to a model until the visitor sends a message.
+  const connect = async () => {
     button.disabled = true;
     const engine = await AssistantMount.start();
     button.hidden = Boolean(engine);
     button.disabled = Boolean(engine);
-  });
+  };
+  button.addEventListener("click", connect);
+  void connect();
 }
