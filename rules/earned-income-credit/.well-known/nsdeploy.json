@@ -1,0 +1,17 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "earned_income_credit_copy",
+      "front_man": "earned_income_credit_copy",
+      "aliases": [
+        "earned_income_credit_copy"
+      ],
+      "url": "earned_income_credit_copy"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' https:; frame-src 'self'; worker-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>Check your benefits | {{site_brand}}</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./palettes/palette_Window_Copy.css">
+  <link rel="stylesheet" href="./app.css">
+  <link rel="stylesheet" href="./assistant.css">
+  <script type="module" src="./site.js"></script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="notice-band">
+    <div class="notice-inner">
+      <span class="wordmark" id="brand"></span>
+      <p>Independent benefit estimates. The relevant agency makes the decision.</p>
+    </div>
+  </header>
+
+  <main class="page">
+    <header class="intro">
+      <h1>Check your benefits</h1>
+      <p class="start"><strong>Start here:</strong> Enter what you know, then select <strong>Check</strong> for five federal benefit estimates.</p>
+      <p class="intro-note">It runs on this page and dated rule copies, needs no AI model and costs nothing.</p>
+    </header>
+
+    <div class="diagram">
+      <section class="workspace" aria-labelledby="browser-title">
+        <header class="workspace-header">
+          <h2 id="browser-title">Your browser</h2>
+          <p>Household and income values stay in this browser.</p>
+          <p class="header-tally">0 household or income fields sent by the form</p>
+        </header>
+
+        <form id="benefit-form" class="benefit-form" autocomplete="off" novalidate>
+          <p class="form-hint">Leave unknown values blank.</p>
+          <div class="form-grid">
+            <div class="field">
+              <label for="region">Region</label>
+              <select id="region">
+                <option value="">Select a region</option>
+                <option value="contiguous">Contiguous US + DC</option>
+                <option value="alaska">Alaska</option>
+                <option value="hawaii">Hawaii</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="householdSize">Household size</label>
+              <input id="householdSize" type="number" min="1" max="99" step="1">
+            </div>
+            <div class="field income-field field-wide">
+              <label for="annualIncome">Annual household income (US$)</label>
+              <input id="annualIncome" type="text" inputmode="decimal">
+            </div>
+            <div class="field">
+              <label for="childAgeBand">Children's ages</label>
+              <select id="childAgeBand">
+                <option value="">Unsure or skip</option>
+                <option value="early-childhood">Early childhood</option>
+                <option value="school-age">School age</option>
+                <option value="both">Both age groups</option>
+                <option value="none">No children</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="schoolEnrolled">Child in school</label>
+              <select id="schoolEnrolled">
+                <option value="">Not sure</option>
+                <option value="true">Yes</option>
+                <option value="false">No</option>
+              </select>
+            </div>
+            <button id="check-button" class="primary-button" type="submit" disabled>Check</button>
+          </div>
+          <details class="tax-fields" id="tax-fields">
+            <summary>Tax credit details (optional)</summary>
+            <div class="form-grid">
+              <div class="field">
+                <label for="filingStatus">Tax filing status</label>
+                <select id="filingStatus">
+                  <option value="">Unsure or skip</option>
+                  <option value="joint">Married filing jointly</option>
+                  <option value="single">Single</option>
+                  <option value="head-of-household">Head of household</option>
+                  <option value="surviving-spouse">Qualifying surviving spouse</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="field"><label for="qualifyingChildren">EITC qualifying children</label><input id="qualifyingChildren" type="number" min="0" max="99" step="1"></div>
+              <div class="field"><label for="adjustedGrossIncome">Adjusted gross income</label><input id="adjustedGrossIncome" type="text" inputmode="decimal"></div>
+              <div class="field"><label for="earnedIncome">Earned income</label><input id="earnedIncome" type="text" inputmode="decimal"></div>
+              <div class="field"><label for="investmentIncome">Disqualified investment income</label><input id="investmentIncome" type="text" inputmode="decimal"></div>
+              <div class="field"><label for="marketplaceIncome">Form 8962 household income</label><input id="marketplaceIncome" type="text" inputmode="decimal"></div>
+            </div>
+          </details>
+          <p id="input-error" class="input-error" role="alert" hidden></p>
+          <div id="household-update-row" class="household-update-row">
+            <span id="household-update" role="status" aria-atomic="true"></span>
+            <button id="stop-household" class="secondary-button household-update-button" type="button" hidden>Stop</button>
+            <button id="undo-household" class="secondary-button household-update-button" type="button" hidden disabled>Undo household update</button>
+          </div>
+        </form>
+
+        <section class="calculation" aria-labelledby="calculated-title">
+          <div class="calc-head">
+            <h3 id="calculated-title" tabindex="-1">Calculated here</h3>
+          </div>
+          <p class="result-summary" id="result-summary" hidden><span id="summary-text"></span><button id="edit-household" class="primary-button" type="button">Edit household</button></p>
+          <p class="check-status" id="check-status" role="status" aria-atomic="true">Select Check to see your estimates.</p>
+          <noscript><p>Enable JavaScript to check the rules on this page.</p></noscript>
+          <div id="results" class="results"></div>
+          <div class="results-preview" id="results-preview">
+            <p>Check compares your household with these five programs.</p>
+            <ul id="preview-list"></ul>
+          </div>
+        </section>
+
+        <section class="ledger" aria-label="Data sent">
+          <details class="ledger-details">
+            <summary class="ledger-line">
+              <span class="privacy-number">0</span>
+              <strong>household or income fields sent by the form</strong>
+              <span id="ledger-status">No approved requests from this tab yet.</span>
+              <span class="ledger-more">Details</span>
+            </summary>
+            <div class="ledger-detail">
+              <h3 id="ledger-title">Data sent</h3>
+              <ul id="ledger-entries"></ul>
+              <p>Check sends nothing. After you approve each request, Read live rule copies sends your region and year to a rule site, and that rule site's address to Peer Preflight for its check. Every such request also carries the name of the read and a random request ID.</p>
+              <p>Translate checklist: Peer Preflight first receives the translation site's address and a random request ID. After you approve the translation request, it runs in this browser on your selected model. The translation site is read only for its public files. Your model provider receives the standard checklist text, the language name and the translation network's public instructions, using your key.</p>
+              <p>Open official page opens the program's page in a new tab without your form values; it is not listed here.</p>
+              <p>Words you type in the assistant go to the model provider you choose (see Ask the assistant).</p>
+            </div>
+          </details>
+        </section>
+      </section>
+
+      <aside class="rule-sites" aria-labelledby="sources-title">
+        <div class="mobile-flow" aria-hidden="true">
+          <span class="mobile-arrow"></span>
+          Rule copies
+        </div>
+        <header class="source-header">
+          <h2 id="sources-title">Rule sites</h2>
+          <p>Dated public copies come with this page. Read live rule copies sends your region and year to these sites, and each site's address to Peer Preflight, after you approve each request.</p>
+          <p><button id="live-rules" class="secondary-button" type="button" disabled>Read live rule copies</button></p>
+          <p id="live-status" role="status"></p>
+        </header>
+        <ul id="rule-list" class="rule-list"></ul>
+      </aside>
+    </div>
+
+    <div class="diagram lower">
+    <div class="lower-main">
+    <section class="checklist-panel" aria-labelledby="checklist-title">
+      <h2 id="checklist-title">Document checklist</h2>
+      <p>General preparation for all five programs. The list contains no form details or estimates.</p>
+      <button class="secondary-button" id="export-all" type="button" disabled>Export all checklists</button>
+      <div class="field">
+        <label for="language">Requested translation language</label>
+        <select id="language"><option value="">Select a language</option></select>
+      </div>
+      <button class="secondary-button" id="translate" type="button" disabled>Translate checklist</button>
+      <p id="translation-status" role="status"></p>
+      <pre id="translation-text" hidden></pre>
+    </section>
+
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask the assistant</h2>
+      <p>Your words and anything the assistant reads from this page (which can include values you enter) are sent to your chosen model provider. Check benefits with the form to keep your values here, or ask general questions such as “What documents should I prepare?” without sharing household details.</p>
+      <p>The assistant can save the current household form on request. Changes appear right away. Select Undo household update to restore the previous saved values.</p>
+      <button class="secondary-button" type="button" id="enable-assistant">Enable assistant</button>
+      <p id="assistant-status" role="status">The assistant is off.</p>
+      <div id="agent-app" aria-label="Benefit estimates assistant">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels">
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+        </div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+
+    <details class="glossary" open>
+      <summary>Words used here</summary>
+      <dl>
+        <div>
+          <dt id="glossary-brand"></dt>
+          <dd>A tool for estimating which benefits you might qualify for.</dd>
+        </div>
+        <div>
+          <dt>Rule copy</dt>
+          <dd>A dated copy of federal program rules or guidance from an official source.</dd>
+        </div>
+        <div>
+          <dt id="glossary-preflight"></dt>
+          <dd>An external check that runs before an optional request to another site. Pass and Caution allow a request after approval.</dd>
+        </div>
+        <div>
+          <dt>Likely · Maybe · Unlikely</dt>
+          <dd>Likely means the available information fits the copied rules. Maybe means more needs checking. Unlikely means the entered information misses a rule shown here.</dd>
+        </div>
+        <div>
+          <dt>Official guidance</dt>
+          <dd>Open the verified official source or guidance for a program. Some sources are rule documents. Ask the program for its current application.</dd>
+        </div>
+        <div>
+          <dt>Checklist</dt>
+          <dd>A downloadable list of documents you may want to gather.</dd>
+        </div>
+      </dl>
+    </details>
+    </div>
+    </div>
+
+    <footer class="page-footer">AI agents can use this page through its <a href="./agent-manifest.json">Agent manifest</a>.</footer>
+  </main>
+
+  <template id="rule-source-template">
+    <li class="rule-card">
+      <span class="rule-flow" aria-hidden="true"><span>Rule copy</span></span>
+      <h3 class="source-site"></h3>
+      <div class="source-meta">
+        <p>Copied <time></time></p>
+        <p class="source-preflight"></p>
+      </div>
+    </li>
+  </template>
+
+  <template id="result-template">
+    <article class="result-card">
+      <h4 class="result-title"></h4>
+      <div class="result-grid">
+        <p class="decision"><span class="decision-mark" aria-hidden="true"></span><span class="decision-label"></span></p>
+        <div class="result-explanation">
+          <h5 class="reason-label">Reason</h5>
+          <p class="result-reason"></p>
+          <div class="result-meta">
+            <p class="result-source"><a class="result-site" referrerpolicy="no-referrer">Read source</a> · <span class="copy-date">Copied <time></time></span></p>
+            <details class="result-uncertainty"><summary>Source details and unverified items</summary><ul></ul></details>
+          </div>
+        </div>
+        <div class="result-actions">
+          <button type="button" class="secondary-button application-link">Official guidance</button>
+          <button class="secondary-button export-button" type="button">Export checklist</button>
+        </div>
+      </div>
+      <p class="result-feedback" role="status" aria-atomic="true"></p>
+    </article>
+  </template>
+</body>
+</html>

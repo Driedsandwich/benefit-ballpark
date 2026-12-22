@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "earned_income_credit_copy",
+  "front_man": "earned_income_credit_copy",
+  "available": false,
+  "reason": "This is a static bundle; a public MCP facade requires an application host."
+}

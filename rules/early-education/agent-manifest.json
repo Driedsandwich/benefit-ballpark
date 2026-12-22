@@ -1,0 +1,73 @@
+{
+  "brand": "Head Start Rule Copy",
+  "networks": [
+    {
+      "name": "early_education_copy",
+      "front_man": "early_education_copy",
+      "hocon": "./early_education_copy.network.json",
+      "description": "This independent site publishes a copy of official material made by the tool's publisher. It is not a government site. The relevant agency makes the decision.",
+      "sample_queries": [
+        "Read the rule copy for Alaska for 2026.",
+        "What is the source and version?",
+        "Can you decide if I qualify?"
+      ],
+      "tags": [
+        "agentified-website"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "The model has no direct peer tools. Page-owned calls use a fixed address list and require consent."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "early_education_copy",
+    "front_man": "early_education_copy",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#153a93"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "early_education_copy",
+        "front_man": "early_education_copy",
+        "aliases": [
+          "early_education_copy"
+        ],
+        "url": "early_education_copy"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_rules"
+    ]
+  }
+}

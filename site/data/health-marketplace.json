@@ -1,0 +1,132 @@
+{
+  "id": "health-marketplace",
+  "title": "Marketplace premium tax credit",
+  "year": 2026,
+  "rule": {
+    "id": "marketplace_ptc_2026",
+    "title": "Health Insurance Marketplace premium tax credit, 2026",
+    "measure": "Household income at least 100% but no more than 400% of the federal poverty line (400% upper limit applies again from tax year 2026); applicable percentage table; which FPL year is used",
+    "values": {
+      "income_range_percent_of_fpl": {
+        "lower": 100,
+        "upper": 400,
+        "formula": "household income (Form 8962 line 3) / FPL for family size (Form 8962 line 4)",
+        "lower_limit_exceptions": "household income below 100% can still qualify in some cases (e.g. Marketplace estimated 100-400% at enrollment and APTC paid); see Form 8962 instructions",
+        "cite": "IRC 36B(c)(1); Instructions for Form 8962 (2026)"
+      },
+      "enhanced_400pct_removal": "The temporary removal of the 400% limit covered tax years 2021 through 2025 (IRS Q&A Q7). Draft 2026 Form 8962 instructions (dated Oct 20, 2026): 'For tax years beginning after 2025 ... exceeds 400% ... not eligible'.",
+      "fpl_year_used_for_2026_coverage": 2025,
+      "fpl_2025_table_used_for_2026_usd": {
+        "48_states_dc": {
+          "1": 15650,
+          "2": 21150,
+          "3": 26650,
+          "4": 32150,
+          "5": 37650,
+          "6": 43150,
+          "7": 48650,
+          "8": 54150,
+          "each_additional_over_8": 5500
+        },
+        "alaska": {
+          "1": 19550,
+          "2": 26430,
+          "3": 33310,
+          "4": 40190,
+          "5": 47070,
+          "6": 53950,
+          "7": 60830,
+          "8": 67710,
+          "each_additional_over_8": 6880
+        },
+        "hawaii": {
+          "1": 17990,
+          "2": 24320,
+          "3": 30650,
+          "4": 36980,
+          "5": 43310,
+          "6": 49640,
+          "7": 55970,
+          "8": 62300,
+          "each_additional_over_8": 6330
+        }
+      },
+      "applicable_percentage_table_2026": [
+        {
+          "hh_income_pct_fpl": "less than 133%",
+          "initial": 2.1,
+          "final": 2.1
+        },
+        {
+          "hh_income_pct_fpl": "at least 133% but less than 150%",
+          "initial": 3.14,
+          "final": 4.19
+        },
+        {
+          "hh_income_pct_fpl": "at least 150% but less than 200%",
+          "initial": 4.19,
+          "final": 6.6
+        },
+        {
+          "hh_income_pct_fpl": "at least 200% but less than 250%",
+          "initial": 6.6,
+          "final": 8.44
+        },
+        {
+          "hh_income_pct_fpl": "at least 250% but less than 300%",
+          "initial": 8.44,
+          "final": 9.96
+        },
+        {
+          "hh_income_pct_fpl": "at least 300% but not more than 400%",
+          "initial": 9.96,
+          "final": 9.96
+        }
+      ],
+      "required_contribution_percentage_2026": 9.96,
+      "repayment_cap": "No repayment cap for excess APTC for tax years after 2025 (IRS Q&A Q31, updated 2025-12-23)"
+    },
+    "unit": "percent of FPL; USD per year for FPL table; percent of household income for applicable percentages",
+    "year_or_period": "Tax year / plan year 2026",
+    "source": {
+      "url": "https://www.irs.gov/pub/irs-dft/i8962--dft.pdf",
+      "page_title": "Instructions for Form 8962 (2026), DRAFT - NOT FOR FILING (Cat. No. 60401R, dated Oct 20, 2026)",
+      "page_version_or_date": "Early-release draft dated Oct 20, 2026; PDF text read",
+      "retrieved_on": "2026-12-03",
+      "also_checked": [
+        {
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-25.pdf",
+          "note": "Rev. Proc. 2025-25 sections 3.01 and 3.02 (applicable percentage table and 9.96% required contribution for 2026); PDF text read."
+        },
+        {
+          "url": "https://www.irs.gov/affordable-care-act/individuals-and-families/questions-and-answers-on-the-premium-tax-credit",
+          "note": "IRS Q&A, Page Last Reviewed or Updated 21-Sep-2026; Q7 (updated Feb. 19, 2026) and Q31 (updated Dec. 23, 2025); page text read."
+        },
+        {
+          "url": "https://www.irs.gov/affordable-care-act/individuals-and-families/eligibility-for-the-premium-tax-credit",
+          "note": "IRS page last reviewed 06-Nov-2026. The text retrieved from this page gave 'for years other than 2021 and 2022' for the 400% limit. This differs from the Q&A's 2021-2025 and was not confirmed against the original page, so it is not relied on for the year range."
+        },
+        {
+          "url": "https://www.irs.gov/forms-pubs/about-form-8962",
+          "note": "About Form 8962, Page Last Reviewed or Updated 14-Sep-2026 (page text): lists the current instructions as 2025; Recent developments list has no 2026 item and nothing on 400% or enhanced credits."
+        }
+      ]
+    },
+    "quote": "taxpayers whose household income exceeds 400% of the federal poverty line for their family size are not eligible for the premium tax credit",
+    "quote_provenance": "local_pdf_text",
+    "notes": "For 2026, the 2025 federal poverty lines are used (Form 8962 draft instructions: 'For 2026, the 2025 federal poverty lines are used'; IRS Q&A: eligibility is based on the most recently published guidelines on the first day of open enrollment). Table 1-1/1-2/1-3 values copied from the draft instructions. Applicable-percentage table copied from Rev. Proc. 2025-25.",
+    "unverified": [
+      "Form 8962 instructions are an early-release DRAFT (Oct 20, 2026); the draft itself says to check IRS.gov/Form8962 for legislation enacted after publication; About Form 8962 page (2026-09-14) lists only the 2025 instructions and no 2026 developments; final 2026 instructions not available/checked.",
+      "Whether Congress enacted any extension of the enhanced credits after the House passed H.R. 1834 on 2026-01-08 is not confirmed: the congress.gov page could not be retrieved, and only a search-result snippet mentioned the House vote. The IRS Q&A (2026-09-21) and draft instructions (2026-10-20) treat the 400% limit as applying from 2026.",
+      "The healthcare.gov page /lower-costs/qualify/ was not found (404), and /lower-costs/save-on-monthly-premiums/ gives no income figures. The cms.gov pages were not read.",
+      "Section 36B special rules (lawfully present below 100%, immigrant eligibility, employer coverage affordability) not covered.",
+      "Unverified: The 2026 Form 8962 instructions used here are an early-release draft."
+    ]
+  },
+  "checklist": [
+    "Expected household income records",
+    "Current health coverage details",
+    "Tax household information"
+  ],
+  "officialUrl": "https://www.irs.gov/affordable-care-act/individuals-and-families/eligibility-for-the-premium-tax-credit"
+}

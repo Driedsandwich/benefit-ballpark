@@ -1,0 +1,17 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "benefit_ballpark",
+      "front_man": "benefit_ballpark",
+      "aliases": [
+        "benefit_ballpark"
+      ],
+      "url": "benefit_ballpark"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

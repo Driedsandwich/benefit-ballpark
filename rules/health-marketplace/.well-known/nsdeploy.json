@@ -1,0 +1,17 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "health_marketplace_copy",
+      "front_man": "health_marketplace_copy",
+      "aliases": [
+        "health_marketplace_copy"
+      ],
+      "url": "health_marketplace_copy"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

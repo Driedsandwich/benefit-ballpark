@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "health_marketplace_copy"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "brand": "Benefit Ballpark",
+  "networks": [
+    {
+      "name": "benefit_ballpark",
+      "front_man": "benefit_ballpark",
+      "hocon": "./benefit_ballpark.network.json",
+      "description": "Compare copied federal benefit rules, explain estimates, and prepare for an official application.",
+      "sample_queries": [
+        "Explain my current estimates.",
+        "What documents should I prepare?",
+        "Save my form changes.",
+        "Can you submit an application for me?"
+      ],
+      "tags": [
+        "agentified-website"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "The model has no direct peer tools. Page-owned calls use a fixed address list and require consent."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "benefit_ballpark",
+    "front_man": "benefit_ballpark",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#153a93"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "benefit_ballpark",
+        "front_man": "benefit_ballpark",
+        "aliases": [
+          "benefit_ballpark"
+        ],
+        "url": "benefit_ballpark"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "check_estimates",
+      "set_household",
+      "open_official_page",
+      "export_checklist",
+      "show_ledger"
+    ]
+  },
+  "coded_tools": {
+    "bundle": "./benefits.mjs",
+    "integrity": "sha384-qogz4ahEL+K3obI17Bl9hSmR5ZGLKCseoEMrfyvQe1wF48G9n7BpbJg5H2h1+GeZ"
+  }
+}

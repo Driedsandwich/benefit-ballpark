@@ -1,0 +1,45 @@
+{
+  "active": "public",
+  "site": {
+    "brand": "Benefit Ballpark",
+    "network": "benefit_ballpark",
+    "public": "https://driedsandwich.github.io/benefit-ballpark/"
+  },
+  "rulesBase": "https://benefit-ballpark-rules.vercel.app/",
+  "rules": {
+    "school-meals": {
+      "brand": "School meals Rule Copy",
+      "network": "school_meals_copy"
+    },
+    "phone-discount": {
+      "brand": "Lifeline phone or internet discount Rule Copy",
+      "network": "phone_discount_copy"
+    },
+    "earned-income-credit": {
+      "brand": "Earned Income Tax Credit Rule Copy",
+      "network": "earned_income_credit_copy"
+    },
+    "health-marketplace": {
+      "brand": "Marketplace premium tax credit Rule Copy",
+      "network": "health_marketplace_copy"
+    },
+    "early-education": {
+      "brand": "Head Start Rule Copy",
+      "network": "early_education_copy"
+    }
+  },
+  "peers": {
+    "preflight": {
+      "brand": "Peer Preflight",
+      "url": "https://driedsandwich.github.io/peer-preflight-lab/app/preflight"
+    },
+    "translation": {
+      "brand": "Lingo Bridge",
+      "url": "https://lingo-bridge-271272218381.us-central1.run.app/lingo_bridge"
+    }
+  },
+  "local": {
+    "site": "http://127.0.0.1:8080/",
+    "rules": "http://localhost:8081/"
+  }
+}

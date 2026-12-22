@@ -1,0 +1,507 @@
+{
+  "id": "school-meals",
+  "title": "School meals",
+  "year": 2026,
+  "rule": {
+    "id": "nslp_2026_27",
+    "title": "National School Lunch Program Income Eligibility Guidelines, school year 2026-27",
+    "measure": "Free meals = 130% of 2026 FPL; reduced-price = 185% of 2026 FPL (rounded up to next whole dollar), by household size and pay period",
+    "values": {
+      "48_states_dc_guam_territories": {
+        "1": {
+          "fpl_annual": 15960,
+          "reduced_185": {
+            "annual": 29526,
+            "monthly": 2461,
+            "twice_per_month": 1231,
+            "every_two_weeks": 1136,
+            "weekly": 568
+          },
+          "free_130": {
+            "annual": 20748,
+            "monthly": 1729,
+            "twice_per_month": 865,
+            "every_two_weeks": 798,
+            "weekly": 399
+          }
+        },
+        "2": {
+          "fpl_annual": 21640,
+          "reduced_185": {
+            "annual": 40034,
+            "monthly": 3337,
+            "twice_per_month": 1669,
+            "every_two_weeks": 1540,
+            "weekly": 770
+          },
+          "free_130": {
+            "annual": 28132,
+            "monthly": 2345,
+            "twice_per_month": 1173,
+            "every_two_weeks": 1082,
+            "weekly": 541
+          }
+        },
+        "3": {
+          "fpl_annual": 27320,
+          "reduced_185": {
+            "annual": 50542,
+            "monthly": 4212,
+            "twice_per_month": 2106,
+            "every_two_weeks": 1944,
+            "weekly": 972
+          },
+          "free_130": {
+            "annual": 35516,
+            "monthly": 2960,
+            "twice_per_month": 1480,
+            "every_two_weeks": 1366,
+            "weekly": 683
+          }
+        },
+        "4": {
+          "fpl_annual": 33000,
+          "reduced_185": {
+            "annual": 61050,
+            "monthly": 5088,
+            "twice_per_month": 2544,
+            "every_two_weeks": 2349,
+            "weekly": 1175
+          },
+          "free_130": {
+            "annual": 42900,
+            "monthly": 3575,
+            "twice_per_month": 1788,
+            "every_two_weeks": 1650,
+            "weekly": 825
+          }
+        },
+        "5": {
+          "fpl_annual": 38680,
+          "reduced_185": {
+            "annual": 71558,
+            "monthly": 5964,
+            "twice_per_month": 2982,
+            "every_two_weeks": 2753,
+            "weekly": 1377
+          },
+          "free_130": {
+            "annual": 50284,
+            "monthly": 4191,
+            "twice_per_month": 2096,
+            "every_two_weeks": 1934,
+            "weekly": 967
+          }
+        },
+        "6": {
+          "fpl_annual": 44360,
+          "reduced_185": {
+            "annual": 82066,
+            "monthly": 6839,
+            "twice_per_month": 3420,
+            "every_two_weeks": 3157,
+            "weekly": 1579
+          },
+          "free_130": {
+            "annual": 57668,
+            "monthly": 4806,
+            "twice_per_month": 2403,
+            "every_two_weeks": 2218,
+            "weekly": 1109
+          }
+        },
+        "7": {
+          "fpl_annual": 50040,
+          "reduced_185": {
+            "annual": 92574,
+            "monthly": 7715,
+            "twice_per_month": 3858,
+            "every_two_weeks": 3561,
+            "weekly": 1781
+          },
+          "free_130": {
+            "annual": 65052,
+            "monthly": 5421,
+            "twice_per_month": 2711,
+            "every_two_weeks": 2502,
+            "weekly": 1251
+          }
+        },
+        "8": {
+          "fpl_annual": 55720,
+          "reduced_185": {
+            "annual": 103082,
+            "monthly": 8591,
+            "twice_per_month": 4296,
+            "every_two_weeks": 3965,
+            "weekly": 1983
+          },
+          "free_130": {
+            "annual": 72436,
+            "monthly": 6037,
+            "twice_per_month": 3019,
+            "every_two_weeks": 2786,
+            "weekly": 1393
+          }
+        },
+        "each_additional": {
+          "fpl_annual": 5680,
+          "reduced_185": {
+            "annual": 10508,
+            "monthly": 876,
+            "twice_per_month": 438,
+            "every_two_weeks": 405,
+            "weekly": 203
+          },
+          "free_130": {
+            "annual": 7384,
+            "monthly": 616,
+            "twice_per_month": 308,
+            "every_two_weeks": 284,
+            "weekly": 142
+          }
+        }
+      },
+      "alaska": {
+        "1": {
+          "fpl_annual": 19950,
+          "reduced_185": {
+            "annual": 36908,
+            "monthly": 3076,
+            "twice_per_month": 1538,
+            "every_two_weeks": 1420,
+            "weekly": 710
+          },
+          "free_130": {
+            "annual": 25935,
+            "monthly": 2162,
+            "twice_per_month": 1081,
+            "every_two_weeks": 998,
+            "weekly": 499
+          }
+        },
+        "2": {
+          "fpl_annual": 27050,
+          "reduced_185": {
+            "annual": 50043,
+            "monthly": 4171,
+            "twice_per_month": 2086,
+            "every_two_weeks": 1925,
+            "weekly": 963
+          },
+          "free_130": {
+            "annual": 35165,
+            "monthly": 2931,
+            "twice_per_month": 1466,
+            "every_two_weeks": 1353,
+            "weekly": 677
+          }
+        },
+        "3": {
+          "fpl_annual": 34150,
+          "reduced_185": {
+            "annual": 63178,
+            "monthly": 5265,
+            "twice_per_month": 2633,
+            "every_two_weeks": 2430,
+            "weekly": 1215
+          },
+          "free_130": {
+            "annual": 44395,
+            "monthly": 3700,
+            "twice_per_month": 1850,
+            "every_two_weeks": 1708,
+            "weekly": 854
+          }
+        },
+        "4": {
+          "fpl_annual": 41250,
+          "reduced_185": {
+            "annual": 76313,
+            "monthly": 6360,
+            "twice_per_month": 3180,
+            "every_two_weeks": 2936,
+            "weekly": 1468
+          },
+          "free_130": {
+            "annual": 53625,
+            "monthly": 4469,
+            "twice_per_month": 2235,
+            "every_two_weeks": 2063,
+            "weekly": 1032
+          }
+        },
+        "5": {
+          "fpl_annual": 48350,
+          "reduced_185": {
+            "annual": 89448,
+            "monthly": 7454,
+            "twice_per_month": 3727,
+            "every_two_weeks": 3441,
+            "weekly": 1721
+          },
+          "free_130": {
+            "annual": 62855,
+            "monthly": 5238,
+            "twice_per_month": 2619,
+            "every_two_weeks": 2418,
+            "weekly": 1209
+          }
+        },
+        "6": {
+          "fpl_annual": 55450,
+          "reduced_185": {
+            "annual": 102583,
+            "monthly": 8549,
+            "twice_per_month": 4275,
+            "every_two_weeks": 3946,
+            "weekly": 1973
+          },
+          "free_130": {
+            "annual": 72085,
+            "monthly": 6008,
+            "twice_per_month": 3004,
+            "every_two_weeks": 2773,
+            "weekly": 1387
+          }
+        },
+        "7": {
+          "fpl_annual": 62550,
+          "reduced_185": {
+            "annual": 115718,
+            "monthly": 9644,
+            "twice_per_month": 4822,
+            "every_two_weeks": 4451,
+            "weekly": 2226
+          },
+          "free_130": {
+            "annual": 81315,
+            "monthly": 6777,
+            "twice_per_month": 3389,
+            "every_two_weeks": 3128,
+            "weekly": 1564
+          }
+        },
+        "8": {
+          "fpl_annual": 69650,
+          "reduced_185": {
+            "annual": 128853,
+            "monthly": 10738,
+            "twice_per_month": 5369,
+            "every_two_weeks": 4956,
+            "weekly": 2478
+          },
+          "free_130": {
+            "annual": 90545,
+            "monthly": 7546,
+            "twice_per_month": 3773,
+            "every_two_weeks": 3483,
+            "weekly": 1742
+          }
+        },
+        "each_additional": {
+          "fpl_annual": 7100,
+          "reduced_185": {
+            "annual": 13135,
+            "monthly": 1095,
+            "twice_per_month": 548,
+            "every_two_weeks": 506,
+            "weekly": 253
+          },
+          "free_130": {
+            "annual": 9230,
+            "monthly": 770,
+            "twice_per_month": 385,
+            "every_two_weeks": 355,
+            "weekly": 178
+          }
+        }
+      },
+      "hawaii": {
+        "1": {
+          "fpl_annual": 18360,
+          "reduced_185": {
+            "annual": 33966,
+            "monthly": 2831,
+            "twice_per_month": 1416,
+            "every_two_weeks": 1307,
+            "weekly": 654
+          },
+          "free_130": {
+            "annual": 23868,
+            "monthly": 1989,
+            "twice_per_month": 995,
+            "every_two_weeks": 918,
+            "weekly": 459
+          }
+        },
+        "2": {
+          "fpl_annual": 24890,
+          "reduced_185": {
+            "annual": 46047,
+            "monthly": 3838,
+            "twice_per_month": 1919,
+            "every_two_weeks": 1772,
+            "weekly": 886
+          },
+          "free_130": {
+            "annual": 32357,
+            "monthly": 2697,
+            "twice_per_month": 1349,
+            "every_two_weeks": 1245,
+            "weekly": 623
+          }
+        },
+        "3": {
+          "fpl_annual": 31420,
+          "reduced_185": {
+            "annual": 58127,
+            "monthly": 4844,
+            "twice_per_month": 2422,
+            "every_two_weeks": 2236,
+            "weekly": 1118
+          },
+          "free_130": {
+            "annual": 40846,
+            "monthly": 3404,
+            "twice_per_month": 1702,
+            "every_two_weeks": 1571,
+            "weekly": 786
+          }
+        },
+        "4": {
+          "fpl_annual": 37950,
+          "reduced_185": {
+            "annual": 70208,
+            "monthly": 5851,
+            "twice_per_month": 2926,
+            "every_two_weeks": 2701,
+            "weekly": 1351
+          },
+          "free_130": {
+            "annual": 49335,
+            "monthly": 4112,
+            "twice_per_month": 2056,
+            "every_two_weeks": 1898,
+            "weekly": 949
+          }
+        },
+        "5": {
+          "fpl_annual": 44480,
+          "reduced_185": {
+            "annual": 82288,
+            "monthly": 6858,
+            "twice_per_month": 3429,
+            "every_two_weeks": 3165,
+            "weekly": 1583
+          },
+          "free_130": {
+            "annual": 57824,
+            "monthly": 4819,
+            "twice_per_month": 2410,
+            "every_two_weeks": 2224,
+            "weekly": 1112
+          }
+        },
+        "6": {
+          "fpl_annual": 51010,
+          "reduced_185": {
+            "annual": 94369,
+            "monthly": 7865,
+            "twice_per_month": 3933,
+            "every_two_weeks": 3630,
+            "weekly": 1815
+          },
+          "free_130": {
+            "annual": 66313,
+            "monthly": 5527,
+            "twice_per_month": 2764,
+            "every_two_weeks": 2551,
+            "weekly": 1276
+          }
+        },
+        "7": {
+          "fpl_annual": 57540,
+          "reduced_185": {
+            "annual": 106449,
+            "monthly": 8871,
+            "twice_per_month": 4436,
+            "every_two_weeks": 4095,
+            "weekly": 2048
+          },
+          "free_130": {
+            "annual": 74802,
+            "monthly": 6234,
+            "twice_per_month": 3117,
+            "every_two_weeks": 2877,
+            "weekly": 1439
+          }
+        },
+        "8": {
+          "fpl_annual": 64070,
+          "reduced_185": {
+            "annual": 118530,
+            "monthly": 9878,
+            "twice_per_month": 4939,
+            "every_two_weeks": 4559,
+            "weekly": 2280
+          },
+          "free_130": {
+            "annual": 83291,
+            "monthly": 6941,
+            "twice_per_month": 3471,
+            "every_two_weeks": 3204,
+            "weekly": 1602
+          }
+        },
+        "each_additional": {
+          "fpl_annual": 6530,
+          "reduced_185": {
+            "annual": 12081,
+            "monthly": 1007,
+            "twice_per_month": 504,
+            "every_two_weeks": 465,
+            "weekly": 233
+          },
+          "free_130": {
+            "annual": 8489,
+            "monthly": 708,
+            "twice_per_month": 354,
+            "every_two_weeks": 327,
+            "weekly": 164
+          }
+        }
+      }
+    },
+    "unit": "USD (annual, monthly, twice per month, every two weeks, weekly)",
+    "year_or_period": "Effective July 1, 2026 through June 30, 2027",
+    "source": {
+      "url": "https://public-inspection.federalregister.gov/2026-06842.pdf",
+      "page_title": "Child Nutrition Programs: Income Eligibility Guidelines (FR Doc. 2026-06842, 91 FR 17932)",
+      "page_version_or_date": "Public-inspection PDF (pre-publication copy: Filed 2026-04-08 8:45 am; 'Publication Date: 4/9/2026' printed in the PDF). 91 FR 17932 citation and publication date 2026-04-09 come from the Federal Register API, not from this PDF. Not compared line by line with the printed Federal Register page.",
+      "retrieved_on": "2026-12-03",
+      "also_checked": [
+        {
+          "url": "https://www.federalregister.gov/documents/full_text/text/2026/04/09/2026-06842.txt",
+          "note": "Text version states the method and effective period; its table is an image so the table values were read from the PDF above."
+        },
+        {
+          "url": "https://www.federalregister.gov/api/v1/documents/2026-06842.json",
+          "note": "API metadata: 91 FR 17932, published 2026-04-09 (the citation comes from this API, not from the PDF)."
+        }
+      ]
+    },
+    "quote": "The following are the Income Eligibility Guidelines to be effective from July 1, 2026 through June 30, 2027.",
+    "quote_provenance": "local_pdf_text",
+    "notes": "Table values are the published table (parsed from PDF text; each row's annual free/reduced figures also re-derived as ceil(FPL x 1.30 / 1.85) and matched). 48-state table applies to DC, Guam and territories. Household sizes over 8: add the 'each_additional' row. Stated effect: 2.6% increase over last year's level for a family of four in the 48 states.",
+    "unverified": [
+      "The USDA program pages at fns.usda.gov and fna.usda.gov could not be retrieved because the server refused the request, so those pages were not read. The Federal Register notice is the primary source used."
+    ]
+  },
+  "checklist": [
+    "Recent income records",
+    "Household member list",
+    "School enrollment details"
+  ],
+  "officialUrl": "https://public-inspection.federalregister.gov/2026-06842.pdf"
+}

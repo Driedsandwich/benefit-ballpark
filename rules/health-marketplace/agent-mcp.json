@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "health_marketplace_copy",
+  "front_man": "health_marketplace_copy",
+  "available": false,
+  "reason": "This is a static bundle; a public MCP facade requires an application host."
+}

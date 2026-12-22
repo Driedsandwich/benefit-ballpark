@@ -1,0 +1,17 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "phone_discount_copy",
+      "front_man": "phone_discount_copy",
+      "aliases": [
+        "phone_discount_copy"
+      ],
+      "url": "phone_discount_copy"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
