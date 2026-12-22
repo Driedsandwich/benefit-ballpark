@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "benefit_ballpark"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

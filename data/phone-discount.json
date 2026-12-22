@@ -1,0 +1,156 @@
+{
+  "id": "phone-discount",
+  "title": "Lifeline phone or internet discount",
+  "year": 2026,
+  "rule": {
+    "id": "lifeline",
+    "title": "Lifeline (FCC) consumer qualification",
+    "measure": "Household income <= 135% of Federal Poverty Guidelines, or participation in listed programs",
+    "values": {
+      "income_rule": {
+        "percent_of_fpl": 135,
+        "formula": "annual household income <= 1.35 x FPL for household size",
+        "cite": "47 CFR 54.409(a)(1)"
+      },
+      "published_table_2026_fpl_135pct_annual_usd": {
+        "48_states_dc_territories": {
+          "1": 21546,
+          "2": 29214,
+          "3": 36882,
+          "4": 44550,
+          "5": 52218,
+          "6": 59886,
+          "7": 67554,
+          "8": 75222,
+          "each_additional": 7668
+        },
+        "alaska": {
+          "1": 26933,
+          "2": 36518,
+          "3": 46103,
+          "4": 55688,
+          "5": 65273,
+          "6": 74858,
+          "7": 84443,
+          "8": 94028,
+          "each_additional": 9585
+        },
+        "hawaii": {
+          "1": 24786,
+          "2": 33602,
+          "3": 42417,
+          "4": 51233,
+          "5": 60048,
+          "6": 68864,
+          "7": 77679,
+          "8": 86495,
+          "each_additional": 8816
+        }
+      },
+      "programs_conferring_eligibility_regardless_of_income": [
+        "Medicaid",
+        "Supplemental Nutrition Assistance Program (SNAP)",
+        "Supplemental Security Income (SSI)",
+        "Federal Public Housing Assistance (incl. Housing Choice Voucher, Project-based Rental Assistance, Public Housing, affordable housing programs for American Indians/Alaska Natives/Native Hawaiians)",
+        "Veterans and Survivors Pension Benefit"
+      ],
+      "programs_cite": "47 CFR 54.409(a)(2)",
+      "tribal_lands_additional_programs": [
+        "Bureau of Indian Affairs general assistance",
+        "Tribally administered Temporary Assistance for Needy Families",
+        "Head Start (only households meeting its income standard)",
+        "Food Distribution Program on Indian Reservations"
+      ],
+      "tribal_cite": "47 CFR 54.409(b)"
+    },
+    "unit": "USD per year (table) / percent of FPL",
+    "year_or_period": "2026 Federal Poverty Guidelines (USAC table); eCFR as of 2026-12-01 (last listed amendment 89 FR 70124, 2024-08-29)",
+    "source": {
+      "url": "https://www.lifelinesupport.org/how-to-qualify/",
+      "page_title": "How to Qualify - Universal Service Administrative Company",
+      "page_version_or_date": "No last-updated date shown",
+      "retrieved_on": "2026-12-03",
+      "also_checked": [
+        {
+          "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-47.xml?part=54&section=54.409",
+          "note": "eCFR 47 CFR 54.409 as of 2026-12-01 for the 135% rule and program lists."
+        }
+      ]
+    },
+    "quote": "135% or less than the 2026 Federal Poverty Guidelines",
+    "quote_provenance": "web_page_text",
+    "notes": "USAC table values equal ceil/round(1.35 x fpl_2026) for all 24 rows (checked). Page also says children/dependents in a qualifying program can qualify the household.",
+    "unverified": [
+      "The USAC page lists extended criteria for survivors of domestic violence or trafficking: income at or below 200% of the federal poverty guideline, WIC, free or reduced school lunch or breakfast, and a Pell Grant. The eCFR text of 54.409 does not show them and their legal basis was not checked, so the estimate does not include them.",
+      "The fcc.gov pages were not read.",
+      "Quotes were taken from the page text and have not been checked word for word against the originals.",
+      "Unverified: The FCC adopted Lifeline reforms in 2026. Identity and lawful residence verification may have been added. No change to the 135% line was identified in the sources listed here; the post-reform text has not been checked."
+    ]
+  },
+  "checklist": [
+    "Recent income records",
+    "Proof of participation in a qualifying program, if applicable",
+    "Identity and address records for review"
+  ],
+  "officialUrl": "https://www.lifelinesupport.org/how-to-qualify/",
+  "povertyGuidelines": {
+    "id": "fpl_2026",
+    "title": "HHS Poverty Guidelines 2026",
+    "measure": "Annual federal poverty guideline by household size (100% line)",
+    "values": {
+      "48_states_dc": {
+        "1": 15960,
+        "2": 21640,
+        "3": 27320,
+        "4": 33000,
+        "5": 38680,
+        "6": 44360,
+        "7": 50040,
+        "8": 55720,
+        "each_additional_over_8": 5680
+      },
+      "alaska": {
+        "1": 19950,
+        "2": 27050,
+        "3": 34150,
+        "4": 41250,
+        "5": 48350,
+        "6": 55450,
+        "7": 62550,
+        "8": 69650,
+        "each_additional_over_8": 7100
+      },
+      "hawaii": {
+        "1": 18360,
+        "2": 24890,
+        "3": 31420,
+        "4": 37950,
+        "5": 44480,
+        "6": 51010,
+        "7": 57540,
+        "8": 64070,
+        "each_additional_over_8": 6530
+      }
+    },
+    "unit": "USD per year",
+    "year_or_period": "2026 (effective 2026-01-13 per Federal Register metadata)",
+    "source": {
+      "url": "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines",
+      "page_title": "Poverty Guidelines | ASPE",
+      "page_version_or_date": "No last-updated date shown on the page; page points to Federal Register doc 2026-00755 (published 2026-01-15)",
+      "retrieved_on": "2026-12-03",
+      "also_checked": [
+        {
+          "url": "https://www.federalregister.gov/api/v1/documents/2026-00755.json",
+          "note": "Federal Register API metadata only: title 'Annual Update of the HHS Poverty Guidelines', 91 FR 1797, published 2026-01-15, effective_on 2026-01-13. Table values were NOT read from the Federal Register text (federalregister.gov HTML redirected to an unblock page); the table comes from ASPE and is cross-consistent with the NSLP notice FPL column."
+        }
+      ]
+    },
+    "quote": "2026 poverty guidelines are published in the Federal Register.",
+    "quote_provenance": "web_page_text",
+    "notes": "Table sizes 1-8 plus additional person over 8, for 48 contiguous states and DC, Alaska, Hawaii. The 48-state/DC/Alaska/Hawaii 1-8 values also appear unchanged in the FNS notice FPL column (local_pdf_text).",
+    "unverified": [
+      "The Federal Register notice for 91 FR 1797 could not be retrieved, so its text was not read directly. The ASPE page and the FNS notice agree on all 27 values (24 table cells and 3 additional-person amounts), which were compared value by value."
+    ]
+  }
+}

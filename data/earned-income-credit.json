@@ -1,0 +1,81 @@
+{
+  "id": "earned-income-credit",
+  "title": "Earned Income Tax Credit",
+  "year": 2026,
+  "rule": {
+    "id": "eitc_2026",
+    "title": "Earned Income Tax Credit, tax year 2026",
+    "measure": "Maximum AGI/earned income at which credit is completely phased out, by number of qualifying children and filing status; investment income limit",
+    "values": {
+      "completed_phaseout_amount_usd": {
+        "single_hoh_qss_and_other_filing_statuses": {
+          "0": 19540,
+          "1": 51593,
+          "2": 58629,
+          "3_or_more": 62974
+        },
+        "married_filing_jointly": {
+          "0": 26820,
+          "1": 58863,
+          "2": 65899,
+          "3_or_more": 70244
+        }
+      },
+      "earned_income_amount_usd": {
+        "0": 8680,
+        "1": 13020,
+        "2": 18290,
+        "3_or_more": 18290
+      },
+      "threshold_phaseout_amount_usd": {
+        "single_hoh_qss_and_other": {
+          "0": 10860,
+          "1": 23890,
+          "2": 23890,
+          "3_or_more": 23890
+        },
+        "married_filing_jointly": {
+          "0": 18140,
+          "1": 31160,
+          "2": 31160,
+          "3_or_more": 31160
+        }
+      },
+      "maximum_credit_usd": {
+        "0": 664,
+        "1": 4427,
+        "2": 7316,
+        "3_or_more": 8231
+      },
+      "investment_income_limit_usd": 12200,
+      "investment_income_rule": "credit not allowed if aggregate disqualified investment income exceeds this amount (IRC 32(i))"
+    },
+    "unit": "USD per year",
+    "year_or_period": "Taxable years beginning in 2026",
+    "source": {
+      "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+      "page_title": "Rev. Proc. 2025-32, section 4.06 Earned Income Credit",
+      "page_version_or_date": "Rev. Proc. 2025-32 (modifies Rev. Proc. 2024-40 for OBBBA; 2026 inflation adjustments); PDF text read",
+      "retrieved_on": "2026-12-03",
+      "also_checked": [
+        {
+          "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/eitc-income-limits-maximum-credit-amounts-and-tax-law-updates",
+          "note": "IRS EITC tables page, 'Page Last Reviewed or Updated 16-Nov-2026'; 2026 limits and max credits and $12,200 identical to Rev. Proc. (page text read)."
+        }
+      ]
+    },
+    "quote": "the earned income tax credit is not allowed under § 32(i) if the aggregate amount of certain investment income exceeds $12,200",
+    "quote_provenance": "local_pdf_text",
+    "notes": "The Rev. Proc. says the 'all other filing statuses' column also applies to married taxpayers not filing jointly who satisfy the separated-spouse rules of IRC 32(d). The IRS EITC page labels the limits 'maximum AGI'; the Rev. Proc. defines the completed phaseout as the AGI (or, if greater, earned income) at or above which no credit is allowed.",
+    "unverified": [
+      "Rev. Proc. release date and IRB citation not read from the PDF text.",
+      "Qualifying-child, age, SSN, residency and other non-income rules not covered."
+    ]
+  },
+  "checklist": [
+    "Earnings and investment income records",
+    "Tax filing information",
+    "Dependent information, if applicable"
+  ],
+  "officialUrl": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/eitc-income-limits-maximum-credit-amounts-and-tax-law-updates"
+}

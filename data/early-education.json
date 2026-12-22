@@ -1,0 +1,134 @@
+{
+  "id": "early-education",
+  "title": "Head Start",
+  "year": 2026,
+  "rule": {
+    "id": "head_start",
+    "title": "Head Start income eligibility (45 CFR 1302.12)",
+    "measure": "Income at or below the poverty line (100% FPL) or other categorical eligibility; limited over-income enrollment",
+    "values": {
+      "income_rule": {
+        "percent_of_fpl": 100,
+        "formula": "family income <= federal poverty line (use fpl_2026 table); no computed dollar values given",
+        "cite": "45 CFR 1302.12(c)(1)(i)"
+      },
+      "categorical_eligibility_other_than_income": [
+        {
+          "cite": "1302.12(c)(1)(ii)",
+          "rule": "eligible for, or in absence of child care potentially eligible for, public assistance (includes TANF child-only payments)"
+        },
+        {
+          "cite": "1302.12(c)(1)(iii)",
+          "rule": "child is homeless as defined in part 1305"
+        },
+        {
+          "cite": "1302.12(c)(1)(iv)",
+          "rule": "child is in foster care"
+        }
+      ],
+      "over_income_enrollment": [
+        {
+          "cite": "1302.12(c)(2)",
+          "rule": "children not meeting (c)(1) but who would benefit: up to 10 percent of enrollment"
+        },
+        {
+          "cite": "1302.12(d)(1)",
+          "rule": "additional 35 percent of participants whose income is below 130 percent of the poverty line, if outreach and priority conditions are met"
+        },
+        {
+          "cite": "1302.12(d)(2)",
+          "rule": "for incomes 100-130% FPL program must be able to report information to the regional office"
+        }
+      ]
+    },
+    "unit": "percent of FPL",
+    "year_or_period": "eCFR text as of 2026-12-01 (requested version date); last amendment note: 81 FR 61412 (2016) as amended 89 FR 67807 (2024-08-21)",
+    "source": {
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-45.xml?part=1302&section=1302.12",
+      "page_title": "45 CFR 1302.12 Determining, verifying, and documenting eligibility (eCFR)",
+      "page_version_or_date": "eCFR versioner, as-of 2026-12-01",
+      "retrieved_on": "2026-12-03",
+      "also_checked": [
+        {
+          "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-45.xml?part=1305&section=1305.2",
+          "note": "45 CFR 1305.2 (eCFR text): 'Homeless children' = 'homeless children and youths' in McKinney-Vento Act section 725(2) (42 U.S.C. 11434a(2)); 'public assistance' is NOT defined there and no program list (TANF/SSI) appears."
+        }
+      ]
+    },
+    "quote": "The family's income is equal to or below the poverty line.",
+    "quote_provenance": "web_page_text",
+    "notes": "Paragraph numbers and quotes come from the eCFR text of the rule, which does not name SSI. Head Start uses the current-year poverty line; the 2026 line is in fpl_2026.",
+    "unverified": [
+      "The quoted rule wording has not been checked word for word against the eCFR page.",
+      "The rules for migrant and seasonal Head Start, American Indian and Alaska Native programs, and Early Head Start for pregnant women were not checked. Which programs count as 'public assistance' is also unconfirmed. 45 CFR 1305.2, which was checked, does not define it, and the pages read give no source for that list.",
+      "The Head Start program pages at eclkc.ohs.acf.hhs.gov were not read.",
+      "Unverified: Which specific programs count as public assistance under the Head Start rule."
+    ]
+  },
+  "checklist": [
+    "Family income records",
+    "Child age records",
+    "Documents for any categorical route you plan to ask about"
+  ],
+  "officialUrl": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-45.xml?part=1302&section=1302.12",
+  "povertyGuidelines": {
+    "id": "fpl_2026",
+    "title": "HHS Poverty Guidelines 2026",
+    "measure": "Annual federal poverty guideline by household size (100% line)",
+    "values": {
+      "48_states_dc": {
+        "1": 15960,
+        "2": 21640,
+        "3": 27320,
+        "4": 33000,
+        "5": 38680,
+        "6": 44360,
+        "7": 50040,
+        "8": 55720,
+        "each_additional_over_8": 5680
+      },
+      "alaska": {
+        "1": 19950,
+        "2": 27050,
+        "3": 34150,
+        "4": 41250,
+        "5": 48350,
+        "6": 55450,
+        "7": 62550,
+        "8": 69650,
+        "each_additional_over_8": 7100
+      },
+      "hawaii": {
+        "1": 18360,
+        "2": 24890,
+        "3": 31420,
+        "4": 37950,
+        "5": 44480,
+        "6": 51010,
+        "7": 57540,
+        "8": 64070,
+        "each_additional_over_8": 6530
+      }
+    },
+    "unit": "USD per year",
+    "year_or_period": "2026 (effective 2026-01-13 per Federal Register metadata)",
+    "source": {
+      "url": "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines",
+      "page_title": "Poverty Guidelines | ASPE",
+      "page_version_or_date": "No last-updated date shown on the page; page points to Federal Register doc 2026-00755 (published 2026-01-15)",
+      "retrieved_on": "2026-12-03",
+      "also_checked": [
+        {
+          "url": "https://www.federalregister.gov/api/v1/documents/2026-00755.json",
+          "note": "Federal Register API metadata only: title 'Annual Update of the HHS Poverty Guidelines', 91 FR 1797, published 2026-01-15, effective_on 2026-01-13. Table values were NOT read from the Federal Register text (federalregister.gov HTML redirected to an unblock page); the table comes from ASPE and is cross-consistent with the NSLP notice FPL column."
+        }
+      ]
+    },
+    "quote": "2026 poverty guidelines are published in the Federal Register.",
+    "quote_provenance": "web_page_text",
+    "notes": "Table sizes 1-8 plus additional person over 8, for 48 contiguous states and DC, Alaska, Hawaii. The 48-state/DC/Alaska/Hawaii 1-8 values also appear unchanged in the FNS notice FPL column (local_pdf_text).",
+    "unverified": [
+      "The Federal Register notice for 91 FR 1797 could not be retrieved, so its text was not read directly. The ASPE page and the FNS notice agree on all 27 values (24 table cells and 3 additional-person amounts), which were compared value by value."
+    ]
+  }
+}
