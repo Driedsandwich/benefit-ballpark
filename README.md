@@ -2,7 +2,7 @@
 
 A browser tool for people checking US benefits after a job loss, a birth or a change in care, and for counselors helping them prepare. It compares household information with dated federal rule copies and gives **Likely**, **Maybe**, or **Unlikely**, with the rule used, source and date. It also provides a general document checklist and links to official guidance. The relevant agency makes the decision. This is an independent project.
 
-The configured public address is <https://driedsandwich.github.io/benefit-ballpark/>.
+Try it at <https://driedsandwich.github.io/benefit-ballpark/>.
 
 ## One-minute demo, no model key
 
@@ -39,7 +39,7 @@ Open the estimator's local address in `config/addresses.json`. The two local hos
 - **With a key**, select Enable assistant, open AI model settings, and choose the router, model and credential there. Hosted Otari is the default router. A supported router must allow browser CORS. Try “Explain my current estimates” or “What documents should I prepare?” Chat words and information read from the page, potentially including household values, go to the chosen model provider. Keep values in the form if you want to avoid sharing them in your messages. Use the runtime's profile deletion to remove saved settings.
 - **Translation** uses the requested language and the same full document list that Export checklist produces. Peer Preflight first receives the translation network's address and a random request ID, and checks the address. A Pass or Caution for the exact URL lets the user review the destination, language and full checklist before proceeding. After approval the page reads only the translation network's public files, and the translation runs in this browser on the caller's model: the model provider receives the full checklist, the language name and the translation network's public instructions using the caller's key. The result is shown as an unverified translation. No eligibility result or household input is included. Language choices are requests and availability is unverified.
 
-The model should handle tool calls, short explanations and internal delegation. The manifest and HOCON use the organizer template's hosted router and default model. A reliable minimum model size, the live default-model path, and the other site's supported languages and translation behavior are **Unverified**.
+The model should handle tool calls, short explanations and internal delegation. The manifest and HOCON use the organizer template's hosted router and default model. On December 23, 2026, the public site was checked in Chrome. All five live rule copies were read after consent, with no key. With `gpt-5.5`, the assistant explained the estimates and listed documents to prepare. With `qwen3.8-27b`, one request for an explanation returned no figures, and the cause is unknown. A reliable minimum model size, the live default-model path, and the other site's supported languages and translation behavior are **Unverified**.
 
 ## Call from another agent site
 
