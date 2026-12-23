@@ -681,6 +681,9 @@ h1 {
 }
 
 @media (max-width: 38rem) {
+  /* The notice wraps to a second line here, so headings need more clearance. */
+  html { scroll-padding-top: 7rem; }
+
   .notice-inner {
     flex-direction: column;
     gap: 0.17rem;
