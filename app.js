@@ -327,7 +327,7 @@ export function mountPage(doc = document, {
       for (const copy of copies) loaded.push(await peers.liveRule(copy, region));
       current.useLiveRules(region, loaded.map(({ copy }) => copy));
       const count = loaded.filter(({ live }) => live).length;
-      byId("live-status").textContent = `Read ${count} of ${copies.length} live copies. The other programs use the dated copies. Select Check to compare.`;
+      byId("live-status").textContent = `Read ${count} of ${copies.length} live copies.${count < copies.length ? " The other programs use the dated copies." : ""} Select Check to compare.`;
     } finally {
       peerBusy = false;
       syncButtons();
